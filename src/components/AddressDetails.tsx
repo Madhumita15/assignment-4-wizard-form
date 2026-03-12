@@ -15,7 +15,7 @@ const AddressDetails = () => {
     throw new Error("Form Context is not provided");
   }
   const { state, dispatch } = context;
-  console.log("address data", state.data);
+  
 
   const {
     formState: { errors },

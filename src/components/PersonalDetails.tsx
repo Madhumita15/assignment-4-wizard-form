@@ -33,7 +33,6 @@ const PersonalDetails = () => {
   });
 
   const onSubmit = (data: GlobalFormType) => {
-    console.log("data", data);
     dispatch({ type: "UPDATE_FIELD", payload: data });
     dispatch({ type: "NEXT_STEP" });
   };
